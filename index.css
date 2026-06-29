@@ -1,0 +1,17 @@
+button {
+    padding: 10px 20px;
+    border: none;
+    background-color: royalblue;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card {
+    background-image: linear-gradient(to bottom, #5a2727, #eef7ff);
+}
+
+body {
+    background-image: url("https://www.transparenttextures.com/patterns/cubes.png");
+}
